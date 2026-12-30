@@ -2,6 +2,6 @@ export interface IApiResponse
 {
   statusCode: number,
   isExitoso: boolean,
-  mensaje: string
+  mensaje: string,
   resultado: any
 }

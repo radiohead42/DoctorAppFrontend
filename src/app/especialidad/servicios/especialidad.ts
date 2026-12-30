@@ -9,7 +9,7 @@ import { IEspecialidad } from '../interfaces/especialidad';
 export class Especialidad {
   private readonly http = inject(HttpClient);
 
-  private readonly baseUrl = environment.apiUrl + 'Especialidad/';
+  private readonly baseUrl = environment.apiUrl + 'Especialidad';
 
   lista(): Observable<IApiResponse> {
     return this.http.get<IApiResponse>(`${this.baseUrl}`);

@@ -1,5 +1,7 @@
 @use '@angular/material' as mat;
 
+@include mat.elevation-classes();
+
 html {
   height: 100%;
 

@@ -30,8 +30,8 @@ export class Login {
   private readonly usuarioServicio = inject(Usuario);
   private readonly compartidoServicio = inject(Compartido);
 
-  protected ocultarPassword: boolean = true;
-  protected mostrarLoading: boolean = false;
+  protected ocultarPassword = true;
+  protected mostrarLoading = false;
 
   protected readonly formLogin = this.fb.nonNullable.group({
     username: ['', Validators.required],
