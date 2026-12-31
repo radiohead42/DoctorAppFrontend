@@ -53,7 +53,7 @@ export class Login {
         this.mostrarLoading = false;
       },
       error: (error) => {
-        this.compartidoServicio.mostrarAlerta(error.error, 'Error');
+        this.compartidoServicio.mostrarAlerta(error.error.errores, 'Error');
         this.mostrarLoading = false;
       },
     });

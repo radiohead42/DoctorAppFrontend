@@ -92,8 +92,8 @@ export class ModalEspecialidad implements OnInit {
             this.compartidoServicio.mostrarAlerta('No se pudo guardar la especialidad', 'Error');
           }
         },
-        error: () => {
-          this.compartidoServicio.mostrarAlerta('Ocurrio un error al guardar la alerta', 'Error');
+        error: (e) => {
+          this.compartidoServicio.mostrarAlerta(e.error.errores, 'Error');
         },
       });
     } else {
@@ -109,8 +109,8 @@ export class ModalEspecialidad implements OnInit {
             this.compartidoServicio.mostrarAlerta('No se pudo actualizar la especialidad', 'Error');
           }
         },
-        error: () => {
-          this.compartidoServicio.mostrarAlerta('Ocurrio un error al guardar la alerta', 'Error');
+        error: (e) => {
+          this.compartidoServicio.mostrarAlerta(e.error.errores, 'Error');
         },
       });
     }
